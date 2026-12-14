@@ -10,9 +10,9 @@ export default function manifest() {
     orientation: "portrait",
     icons: [
       {
-        src: "/Jimex-bg.gif",
+        src: "/micem.jpg",
         sizes: "any",
-        type: "image/gif",
+        type: "image/jpg",
         purpose: "any maskable",
       },
     ],
