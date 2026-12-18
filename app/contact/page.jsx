@@ -1,7 +1,4 @@
 "use client";
-
-import { assets } from "@/assets/assets";
-import Image from "next/image";
 import Link from "next/link";
 import React, { useState } from "react";
 
@@ -75,29 +72,24 @@ const Contact = () => {
     {
       
       label: "Email",
-      value: "enochmicah3@gmail.com",
-      href: "mailto:enochmicah3@gmail.com",
+      value: "ayindadigitalworld@gmail.com",
+      href: "mailto:ayindadigitalworld@gmail.com",
     },
     {
    
       label: "Phone",
-      value: "+234 907 6761 102",
-      href: "tel:+2349076761102",
+      value: "+234 812 6639 773",
+      href: "tel:+2348126639773",
     },
     {
      
       label: "Location",
-      value: "Karji Kaduna, Nigeria",
+      value: "Sabon Tasha, Kaduna, Nigeria",
       href: "#",
     },
   ];
 
-  const socialLinks = [
-    { name: "Facebook", icon: assets.facebook_icon, url: "" },
-    { name: "Twitter", icon: assets.twitter_icon, url: "#" },
-    { name: "Instagram", icon: assets.instagram_icon, url: "#" },
-    { name: "Arrow", icon: assets.arrow_icon, url: "#" },
-  ];
+  
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-950 via-black-900 to-cyan-900/90 text-white">
@@ -161,7 +153,7 @@ const Contact = () => {
                       onChange={handleChange}
                       required
                       className="w-full px-4 py-3 bg-white/10 border border-white/20 rounded-lg focus:outline-none focus:border-cyan-400 focus:bg-white/15 transition-all text-white placeholder-gray-400"
-                      placeholder="micah@gmail.com"
+                      placeholder="ayinda@gmail.com"
                     />
                   </div>
                 </div>
@@ -231,7 +223,7 @@ const Contact = () => {
           <h3 className="text-2xl font-bold mb-4">Response Time</h3>
           <p className="text-gray-300 text-lg">
             I typically respond to messages within <span className="text-cyan-400 font-semibold">24-48 hours</span>. 
-            For urgent matters, please call or email directly.
+            For urgent matters, please just click the, whatsApp, phone or email button directly.
           </p>
         </div>
       </div>

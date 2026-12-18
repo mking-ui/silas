@@ -1,62 +1,55 @@
 
 
-import mice from "./mice.png";
-import micem from "./micem.jpg";
-import Zippor from "./Zippor.jpg";
-import graduate from "./graduate.jpg";
-import graphic from "./graphic.jpg";
-import typist from "./typist.jpg";
-import end from "./end.jpg";
-import front from "./front.jpg";
-import Desmond from "./Desmond.jpg";
 import instagram_icon from "./instagram_icon.svg";
 import facebook_icon from "./facebook_icon.svg";
 import twitter_icon from "./twitter_icon.svg";
 import arrow_icon from "./arrow_icon.svg";
 import decrease_arrow from "./decrease_arrow.svg";
-import na from "./na.jpg";
-import nb from "./nb.jpg"
-import nc from "./nc.jpg"
-import nd from "./nd.jpg"
-import nf from "./nf.jpg"
-import ng from "./ng.jpg"
-import nh from "./nh.jpg"
-import ni from "./ni.jpg"
 
-import nk from "./nk.jpg"
-import nl from "./nl.jpg"
-import nm from "./nm.jpg"
-import nn from "./nn.jpg"
-import no from "./no.jpg"
-import np from "./np.jpg"
-import nq from "./nq.jpg"
-import nr from "./nr.jpg"
-import ns from "./ns.jpg"
-import nt from "./nt.jpg"
-import nu from "./nu.jpg"
-import nv from "./nv.jpg"
-import nw from "./nw.jpg"
-import nx from "./nx.jpg"
-import ny from "./ny.jpg"
-import nz from "./nz.jpg"
-import nnb from "./nnb.jpg"
-import nnq from "./nnq.jpg"
-import on from "./on.jpg"
-import ne from "./ne.jpg"
+import AA from "./AA.jpg";
+import AB from "./AB.jpg"
+import AC from "./AC.jpg"
+import AD from "./AD.jpg"
+import AE from "./AE.jpg"
+import AF from "./AF.jpg"
+import AG from "./AG.jpg"
+import AH from "./AH.jpg"
+import AI from "./AI.jpg"
+import AJ from "./AJ.jpg"
+import AK from "./AK.jpg"
+import AL from "./AL.jpg"
+import micem from"./micem.jpg"
+
+import BA from "./BA.jpg"
+import BB from "./BB.jpg"
+import BC from "./BC.jpg"
+import BD from "./BD.jpg"
+import BE from "./BE.jpg"
+import BF from "./BF.jpg"
+import BG from "./BG.jpg"
+import BH from "./BH.jpg"
+import BI from "./BI.jpg"
+import BJ from "./BJ.jpg"
+import BL from "./BL.jpg"
+import BM from "./BM.jpg"
+import BN from "./BN.jpg"
+import BO from "./BO.jpg"
+import BP from "./BP.jpg"
+import BQ from "./BQ.jpg"
+import BR from "./BR.jpg"
+import BS from "./BS.jpg"
+import BT from "./BT.jpg"
+import BU from "./BU.jpg"
+import BV from "./BV.jpg"
+
 
 
 export const assets = {
-  nnb, nnq, on, na, nb, nc, nd, ne, nf, ng, nh, ni, nk, nl, nm, nn, no, np, nq, nr, ns, nt, nu, nv, nw, nx, ny, nz,
-  Desmond,
-  end,
-  front,
-  graphic,
-  typist,
+AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK, AL,  BA, BB, BC, BD, BE, BF, BG, BH, BI, BJ,  BL, BM, BN, BM, BO, BP, BR, BQ, BU, BV, BS, BT,
   decrease_arrow,
-  mice,
+ 
   micem,
-  Zippor,
-  graduate,
+  
   arrow_icon,
   instagram_icon,
   facebook_icon,

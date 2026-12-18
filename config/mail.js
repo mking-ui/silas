@@ -13,7 +13,7 @@ export const sendMail = async ({ to, subject, html }) => {
     });
 
     const mailOptions = {
-      from: `"Micah Enoch Portfolio" <${process.env.EMAIL_USER}>`,
+      from: `"Silas Simon Portfolio" <${process.env.EMAIL_USER}>`,
       to,
       subject,
       html,

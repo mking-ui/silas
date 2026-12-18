@@ -26,7 +26,6 @@ export default function RootLayout({ children }) {
         <PWARegister />
         <Toaster />
         <FloatingContact />
-
         {children}
         <Footer />
       </body>

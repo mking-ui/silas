@@ -3,20 +3,20 @@ import { Mail, MessageCircle, Phone } from "lucide-react";
 const actions = [
   {
     label: "Chat on WhatsApp",
-    href: "https://wa.me/2349076761102",
+    href: "https://wa.me/2348126639773",
     icon: MessageCircle,
     className: "bg-[#25D366] hover:bg-[#1fb95a]",
     external: true,
   },
   {
     label: "Contact me",
-    href: "/contact",
+    href: "tel:+2348126639773",
     icon: Phone,
     className: "bg-cyan-600 hover:bg-cyan-500",
   },
   {
     label: "Email me on Gmail",
-    href: "mailto:enochmicah3@gmail.com",
+    href: "mailto:ayindadigitalworld@gmail.com",
     icon: Mail,
     className: "bg-red-600 hover:bg-red-500",
   },

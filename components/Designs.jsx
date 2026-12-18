@@ -17,12 +17,12 @@ const designCategories = [
 ];
 
 const fallbackGallery = [
-  { id: 1, src: assets.Desmond, name: "Professional Portrait", category: "Portrait" },
-  { id: 2, src: assets.Zippor, name: "Modern Brand Concept", category: "Branding" },
-  { id: 3, src: assets.graduate, name: "Graduation Celebration", category: "Event" },
-  { id: 5, src: assets.na, name: "Brand Identity Pack", category: "Branding" },
-  { id: 6, src: assets.nb, name: "Branding Poster", category: "Poster" },
-  { id: 7, src: assets.nc, name: "Integrity Menu Design", category: "Business" },
+  { id: 1, src: assets.BB, name: "Professional Portrait", category: "Portrait" },
+  { id: 2, src: assets.BA, name: "Modern Brand Concept", category: "Branding" },
+  { id: 3, src: assets.BC, name: "Graduation Celebration", category: "Event" },
+  { id: 5, src: assets.BD, name: "Brand Identity Pack", category: "Branding" },
+  { id: 6, src: assets.BE, name: "Branding Poster", category: "Poster" },
+  { id: 7, src: assets.BF, name: "Integrity Menu Design", category: "Business" },
  ];
 
 const Designs = () => {
@@ -62,9 +62,7 @@ const Designs = () => {
                   className="object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors duration-300 flex items-end">
-                  <div className="w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
-                    <p className="text-white font-semibold text-lg">{image.name}</p>
-                  </div>
+                  
                 </div>
               </div>
             </div>
@@ -112,7 +110,7 @@ const Designs = () => {
             </div>
 
             <div className="mt-3 text-center">
-              <h2 className="text-3xl font-bold">{selectedImage.name}</h2>
+             
               {selectedImage.date && (
                 <p className="mt-2 text-sm text-slate-300">Completed: {selectedImage.date}</p>
               )}

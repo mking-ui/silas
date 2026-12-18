@@ -14,41 +14,33 @@ const designCategories = [
   "Business",
   "Event",
   "Marketing",
+  "Logo"
 ];
 
 const fallbackGallery = [
-  { id: 1, src: assets.Desmond, name: "Professional Portrait", category: "Portrait" },
-  { id: 2, src: assets.Zippor, name: "Modern Brand Concept", category: "Branding" },
-  { id: 3, src: assets.graduate, name: "Graduation Celebration", category: "Event" },
-  { id: 5, src: assets.na, name: "Brand Identity Pack", category: "Branding" },
-  { id: 6, src: assets.nb, name: "Branding Poster", category: "Poster" },
-  { id: 7, src: assets.nc, name: "Integrity Menu Design", category: "Business" },
-  { id: 8, src: assets.nd, name: "Mega Grills Campaign", category: "Branding" },
-  { id: 9, src: assets.ne, name: "Birthday Flyer Design", category: "Flyer" },
-  { id: 10, src: assets.nf, name: "Jotter Front Cover", category: "Marketing" },
-  { id: 11, src: assets.ng, name: "Church Event Flyer", category: "Flyer" },
-  { id: 12, src: assets.nh, name: "Social Media Promo", category: "Social Media" },
-  { id: 13, src: assets.ni, name: "Social Media Campaign", category: "Social Media" },
-  { id: 14, src: assets.nk, name: "Creative Promotional Design", category: "Marketing" },
-  { id: 15, src: assets.nl, name: "Marketing Poster Layout", category: "Poster" },
-  { id: 16, src: assets.nm, name: "Creative Artwork Series", category: "Branding" },
-  { id: 17, src: assets.nn, name: "Creative Design Concept", category: "Branding" },
-  { id: 18, src: assets.no, name: "Display Poster Design", category: "Poster" },
-  { id: 19, src: assets.np, name: "Poster Design Concept", category: "Poster" },
-  { id: 20, src: assets.nq, name: "Brand Design Presentation", category: "Branding" },
-  { id: 21, src: assets.nr, name: "Birthday Celebration Poster", category: "Event" },
-  { id: 22, src: assets.ns, name: "Envelope Design Concept", category: "Marketing" },
-  { id: 23, src: assets.nt, name: "Business Flyer Layout", category: "Flyer" },
-  { id: 24, src: assets.nu, name: "Flyer Design Composition", category: "Flyer" },
-  { id: 25, src: assets.nv, name: "Promo Design Artwork", category: "Marketing" },
-  { id: 26, src: assets.nw, name: "Poster Layout Draft", category: "Poster" },
-  { id: 27, src: assets.nx, name: "Brand Visual Identity", category: "Branding" },
-  { id: 28, src: assets.ny, name: "Marketing Design Visual", category: "Marketing" },
-  { id: 29, src: assets.nz, name: "New Month Design", category: "Social Media" },
-  { id: 30, src: assets.nnb, name: "Creative Brand Design", category: "Branding" },
-  { id: 31, src: assets.nnq, name: "Wedding Jotter Design", category: "Event" },
-  { id: 32, src: assets.on, name: "Business Card Design", category: "Business" },
-];
+  { id: 1, src: assets.BA, name: "Professional Portrait", category: "Portrait" },
+  { id: 2, src: assets.BB, name: "Modern Brand Concept", category: "Branding" },
+  { id: 3, src: assets.BC, name: "Graduation Celebration", category: "Event" },
+  { id: 5, src: assets.BD, name: "Brand Identity Pack", category: "Branding" },
+  { id: 6, src: assets.BE, name: "Branding Poster", category: "Poster" },
+  { id: 7, src: assets.BE, name: "Integrity Menu Design", category: "Business" },
+  { id: 8, src: assets.BF, name: "Mega Grills Campaign", category: "Branding" },
+  { id: 9, src: assets.BG, name: "Birthday Flyer Design", category: "Flyer" },
+  { id: 10, src: assets.BI, name: "Jotter Front Cover", category: "Marketing" },
+
+  { id: 12, src: assets.BJ, name: "Social Media Promo", category: "Social Media" },
+  { id: 13, src: assets.BL, name: "Social Media Campaign", category: "Social Media" },
+  { id: 14, src: assets.BM, name: "Creative Promotional Design", category: "Marketing" },
+  { id: 15, src: assets.BN, name: "Marketing Poster Layout", category: "Poster" },
+  { id: 16, src: assets.BO, name: "Creative Artwork Series", category: "Branding" },
+  { id: 17, src: assets.BP, name: "Creative Design Concept", category: "Branding" },
+  { id: 18, src: assets.BQ, name: "Display Poster Design", category: "Poster" },
+  { id: 19, src: assets.BR, name: "Poster Design Concept", category: "Poster" },
+  { id: 20, src: assets.BS, name: "Brand Design Presentation", category: "Branding" },
+  { id: 21, src: assets.BT, name: "Birthday Celebration Poster", category: "Event" },
+  { id: 22, src: assets.BU, name: "Envelope Design Concept", category: "Marketing" },
+  { id: 23, src: assets.BV, name: "Business Flyer Layout", category: "Flyer" },
+ ];
 
 const Graphics = () => {
   const [selectedImage, setSelectedImage] = useState(null);
@@ -103,9 +95,7 @@ const Graphics = () => {
               onClick={() => setSelectedImage(image)}
             >
               <div className="relative h-72 bg-white/5 rounded-xl overflow-hidden shadow-lg hover:shadow-cyan-500/30 transition-all duration-300">
-                <span className="absolute left-3 top-3 z-10 rounded-full bg-slate-900/80 px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wide text-cyan-300">
-                  {image.category || "Design"}
-                </span>
+              
                 <Image
                   src={image.src}
                   alt={image.name}
@@ -113,9 +103,7 @@ const Graphics = () => {
                   className="object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-black/40 group-hover:bg-black/50 transition-colors duration-300 flex items-end">
-                  <div className="w-full p-4 bg-gradient-to-t from-black/80 to-transparent">
-                    <p className="text-white font-semibold text-lg">{image.name}</p>
-                  </div>
+                  
                 </div>
               </div>
             </div>
@@ -153,7 +141,7 @@ const Graphics = () => {
             </div>
 
             <div className="mt-3 text-center">
-              <h2 className="text-3xl font-bold">{selectedImage.name}</h2>
+             
               {selectedImage.date && (
                 <p className="mt-2 text-sm text-slate-300">Completed: {selectedImage.date}</p>
               )}

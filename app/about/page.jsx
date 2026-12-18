@@ -7,11 +7,14 @@ import Link from "next/link";
 const skills = [
     "Graphic Design",
     "Brand Design",
-    "Web Design",
-    "Typing & Documentation",
-    "Excel Data Formatting",
-    "Portfolio Design",
-    "Content Presentation",
+    "Logistic Expert",
+  "Printing and Publishing",
+  "Procurement Specialist",
+  "Supply Chain Officer",
+  "Outsourcing Specialist",
+  "Warehouse Specialist",
+  "Social Media Manager",
+  "General Contractor",
 ];
 
 const tools = [
@@ -19,9 +22,6 @@ const tools = [
     "Adobe Photoshop",
     "Pixellap",
     "Corel Draw",
-    
-   
-    
     "GitHub",
     "Microsoft Excel",
     "Word",
@@ -60,7 +60,7 @@ export default function AboutPage() {
                             Silas Simon.
                         </h1>
                         <p className="mb-5 text-base text-justify leading-8 text-slate-200 md:text-lg">
-                          Ayinda Digital Word Multi Service is a customer-focused business committed to providing reliable, innovative and professional solutions across different sectors. We bring together creativity, expertise and efficiency to meet the diverse needs of individuals, businesses and organization
+                          Ayinda Digital World Multi Service is a customer-focused business committed to providing reliable, innovative and professional solutions across different sectors. We bring together creativity, expertise and efficiency to meet the diverse needs of individuals, businesses and organization
                         </p>
                         <p className="text-base leading-8  text-justify text-slate-300 md:text-lg">
                             My goal is simple: to turn ideas into polished digital experiences that feel
